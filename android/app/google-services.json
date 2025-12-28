@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "292515812268",
+    "project_id": "fyp---habit-tracker-app",
+    "storage_bucket": "fyp---habit-tracker-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:292515812268:android:880e5f1b16cc906169a009",
+        "android_client_info": {
+          "package_name": "com.company.DailyFuel"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "292515812268-hpcj6t9p4n8mme6q214cnnvptl8r9qb0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7mWqO31lwFWWChJb2pSGUYYN0xoCjAPM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "292515812268-hpcj6t9p4n8mme6q214cnnvptl8r9qb0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "292515812268-sd241or8h0l8hokgu9i79aukp0qouged.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.dailyfuel"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:292515812268:android:c178a91f4d7bf51e69a009",
+        "android_client_info": {
+          "package_name": "com.example.dailyfuel_FYP"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "292515812268-bc1vkr6558cf0gvhmi9o187eeupjrrb1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.dailyfuel_FYP",
+            "certificate_hash": "af293fc54a59990339ff870615d8abd0f1a9ddf0"
+          }
+        },
+        {
+          "client_id": "292515812268-hpcj6t9p4n8mme6q214cnnvptl8r9qb0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7mWqO31lwFWWChJb2pSGUYYN0xoCjAPM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "292515812268-hpcj6t9p4n8mme6q214cnnvptl8r9qb0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "292515812268-sd241or8h0l8hokgu9i79aukp0qouged.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.dailyfuel"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

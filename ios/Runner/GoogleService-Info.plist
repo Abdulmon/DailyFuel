@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>292515812268-vv23qp29edbq2586iv31lgo4vu4caluu.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.292515812268-vv23qp29edbq2586iv31lgo4vu4caluu</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>292515812268-1ke31a706cqgenrvlg5uskcv35bnr94i.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyAUuOFdpZFhh_-jPtAH-lLwVzVBpXm4alE</string>
+	<key>GCM_SENDER_ID</key>
+	<string>292515812268</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.dailyfuelFyp</string>
+	<key>PROJECT_ID</key>
+	<string>fyp---habit-tracker-app</string>
+	<key>STORAGE_BUCKET</key>
+	<string>fyp---habit-tracker-app.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:292515812268:ios:7a6e212547352eef69a009</string>
+</dict>
+</plist>
